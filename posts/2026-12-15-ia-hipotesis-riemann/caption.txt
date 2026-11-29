@@ -1,0 +1,13 @@
+🔢 ¿Una IA ayudó a resolver el problema más famoso de la matemática?
+
+El 20 de noviembre, Levent Alpöge, un matemático que trabaja en Anthropic, anunció que demostró la hipótesis de Riemann con ayuda de Claude, la IA de esa empresa. Es un misterio sobre los números primos que nadie había resuelto desde 1859.
+
+La prueba está escrita en código, y un programa que revisa cada paso dice que es correcta. Pero todavía no hay una versión que los matemáticos puedan leer y entender, y el premio de 1 millón de dólares tardaría años en llegar.
+
+¿Crees que la IA va a resolver más misterios de la ciencia? 👇
+
+📌 Compártelo con alguien que ame las matemáticas.
+
+Fuente: Scientific American / Madri+d
+
+#inteligenciaartificial #ia #matematicas #ciencia #tecnologia
