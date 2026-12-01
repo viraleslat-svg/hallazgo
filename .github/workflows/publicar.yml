@@ -9,7 +9,7 @@ on:
   # Si cambia el script o el workflow, corre solo una prueba (no publica nada).
   push:
     branches: [main]
-    paths: ['scripts/**', '.github/workflows/**']
+    paths: ['scripts/publicar.mjs', '.github/workflows/publicar.yml']
   workflow_dispatch:
     inputs:
       modo:

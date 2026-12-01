@@ -1,0 +1,44 @@
+name: Métricas de Instagram
+
+on:
+  schedule:
+    # 11:47 UTC = 08:47 en Argentina: a esa hora la historia de la noche anterior todavía está activa.
+    - cron: '47 11 * * *'
+  # Si cambia el script o este workflow, corre una vez para probarlo.
+  push:
+    branches: [main]
+    paths: ['scripts/metricas.mjs', '.github/workflows/metricas.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# El mismo grupo que la publicación, para que nunca suban cambios al mismo tiempo.
+concurrency:
+  group: publicar-instagram
+  cancel-in-progress: false
+
+jobs:
+  metricas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Leer métricas
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: node scripts/metricas.mjs
+
+      - name: Guardar métricas
+        # Corre aunque falten estadísticas: los seguidores y los "me gusta" se guardan igual.
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain metricas)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add metricas
+            git commit -m "Métricas del $(TZ=America/Argentina/Buenos_Aires date +%d/%m/%Y)"
+            git pull --rebase
+            git push
+          fi
