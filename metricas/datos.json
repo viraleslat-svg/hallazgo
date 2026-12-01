@@ -1,0 +1,109 @@
+{
+  "dias": [
+    {
+      "fecha": "2026-12-01",
+      "seguidores": 1,
+      "seguidos": 7,
+      "publicaciones": 8
+    }
+  ],
+  "publicaciones": {
+    "18136767751773331": {
+      "fecha": "2026-12-01",
+      "publicado": "2026-12-01T17:06:38.000Z",
+      "tipo": "Reel",
+      "tema": "Apple prepara su propio agente de IA… y lo delató una oferta de tra…",
+      "carpeta": "2026-12-01-ia-apple-agente",
+      "permalink": "https://www.instagram.com/reel/DgaegMVPCsY/",
+      "me_gusta": 0,
+      "comentarios": 0,
+      "metricas": {}
+    },
+    "18137620265497720": {
+      "fecha": "2026-12-01",
+      "publicado": "2026-12-01T03:21:43.000Z",
+      "tipo": "Carrusel",
+      "tema": "La Voyager 1 acaba de hacer historia: está a un día luz de la Tierra.",
+      "carpeta": "2026-11-30-espacio-voyager-1-dia-luz",
+      "permalink": "https://www.instagram.com/p/DgZAJuDCSxW/",
+      "me_gusta": 0,
+      "comentarios": 0,
+      "metricas": {}
+    },
+    "18122670704281517": {
+      "fecha": "2026-11-29",
+      "publicado": "2026-11-30T02:29:13.000Z",
+      "tipo": "Carrusel",
+      "tema": "3 hallazgos de la semana, por si te los perdiste",
+      "carpeta": "2026-11-29-resumen-3-hallazgos-semana",
+      "permalink": "https://www.instagram.com/p/DgWVVlRjDOw/",
+      "me_gusta": 0,
+      "comentarios": 0,
+      "metricas": {}
+    },
+    "17917904142508216": {
+      "fecha": "2026-11-29",
+      "publicado": "2026-11-29T16:02:23.000Z",
+      "tipo": "Reel",
+      "tema": "Los 3 hallazgos de la semana, en un ratito",
+      "carpeta": "2026-11-29-resumen-3-hallazgos-semana",
+      "permalink": "https://www.instagram.com/reel/DgVNkPFgxCL/",
+      "me_gusta": 2,
+      "comentarios": 0,
+      "metricas": {}
+    },
+    "17969367566981636": {
+      "fecha": "2026-11-28",
+      "publicado": "2026-11-29T02:21:04.000Z",
+      "tipo": "Carrusel",
+      "tema": "Eran desconocidas para la ciencia: 57 especies nuevas viven en el f…",
+      "carpeta": "2026-11-28-ciencia-57-especies-mar-argentino",
+      "permalink": "https://www.instagram.com/p/DgTvnqqDTlW/",
+      "me_gusta": 1,
+      "comentarios": 0,
+      "metricas": {}
+    },
+    "18160772506519257": {
+      "fecha": "2026-11-28",
+      "publicado": "2026-11-28T16:04:14.000Z",
+      "tipo": "Reel",
+      "tema": "57 especies que nadie había visto nunca, en el fondo del mar argentino",
+      "carpeta": "2026-11-28-ciencia-57-especies-mar-argentino",
+      "permalink": "https://www.instagram.com/reel/DgSo-qbBdT3/",
+      "me_gusta": 1,
+      "comentarios": 0,
+      "metricas": {}
+    },
+    "18110990843315567": {
+      "fecha": "2026-11-27",
+      "publicado": "2026-11-28T02:23:15.000Z",
+      "tipo": "Carrusel",
+      "tema": "Mientras duermes, tu cerebro hace limpieza",
+      "carpeta": "2026-11-27-ciencia-cerebro-sueno",
+      "permalink": "https://www.instagram.com/p/DgRLEskDsNY/",
+      "me_gusta": 1,
+      "comentarios": 0,
+      "metricas": {}
+    },
+    "17942938158385288": {
+      "fecha": "2026-11-24",
+      "publicado": "2026-11-24T12:07:30.000Z",
+      "tipo": "Carrusel",
+      "tema": "A solo 28 años luz de la Tierra hay un sistema de tres estrellas qu…",
+      "carpeta": null,
+      "permalink": "https://www.instagram.com/p/DgH6xCZnb6N/",
+      "me_gusta": 2,
+      "comentarios": 0,
+      "metricas": {}
+    }
+  },
+  "historias": {
+    "17925148137456939": {
+      "fecha": "2026-12-01",
+      "tema": "La Voyager 1 acaba de hacer historia: está a un día luz de la Tierra.",
+      "carpeta": "2026-11-30-espacio-voyager-1-dia-luz",
+      "metricas": {}
+    }
+  },
+  "actualizado": "2026-12-01T15:45"
+}

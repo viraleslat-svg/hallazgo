@@ -1,0 +1,46 @@
+# Métricas de @hallazgo.lat
+
+Actualizado el 01/12 a las 15:45 (hora de Argentina). Se actualiza solo todos los días a la mañana.
+
+> ⚠️ Por ahora solo se ven seguidores, "me gusta" y comentarios. Para ver alcance, vistas, guardados y compartidos, el token necesita el permiso **instagram_manage_insights**.
+
+## Seguidores
+
+**1** seguidor · — desde ayer · — en 7 días · sigue a 7 · 8 publicaciones
+
+| Día | Seguidores | Alcance del día anterior | Visitas al perfil |
+|---|---:|---:|---:|
+| 01/12 | 1 | — | — |
+
+## Publicaciones
+
+Las últimas 21, de la más nueva a la más vieja. Los números son el total desde que se publicó.
+
+| Fecha | Tipo | Tema | Alcance | Vistas | Me gusta | Coment. | Guardados | Compartidos | Seguidores nuevos |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 01/12 | Reel | [Apple prepara su propio agente de IA… y lo delató una oferta de tra…](https://www.instagram.com/reel/DgaegMVPCsY/) | — | — | 0 | 0 | — | — | — |
+| 01/12 | Carrusel | [La Voyager 1 acaba de hacer historia: está a un día luz de la Tierra.](https://www.instagram.com/p/DgZAJuDCSxW/) | — | — | 0 | 0 | — | — | — |
+| 29/11 | Carrusel | [3 hallazgos de la semana, por si te los perdiste](https://www.instagram.com/p/DgWVVlRjDOw/) | — | — | 0 | 0 | — | — | — |
+| 29/11 | Reel | [Los 3 hallazgos de la semana, en un ratito](https://www.instagram.com/reel/DgVNkPFgxCL/) | — | — | 2 | 0 | — | — | — |
+| 28/11 | Carrusel | [Eran desconocidas para la ciencia: 57 especies nuevas viven en el f…](https://www.instagram.com/p/DgTvnqqDTlW/) | — | — | 1 | 0 | — | — | — |
+| 28/11 | Reel | [57 especies que nadie había visto nunca, en el fondo del mar argentino](https://www.instagram.com/reel/DgSo-qbBdT3/) | — | — | 1 | 0 | — | — | — |
+| 27/11 | Carrusel | [Mientras duermes, tu cerebro hace limpieza](https://www.instagram.com/p/DgRLEskDsNY/) | — | — | 1 | 0 | — | — | — |
+| 24/11 | Carrusel | [A solo 28 años luz de la Tierra hay un sistema de tres estrellas qu…](https://www.instagram.com/p/DgH6xCZnb6N/) | — | — | 2 | 0 | — | — | — |
+
+## Reels vs. carruseles
+
+| Promedio por publicación | Reels | Carruseles |
+|---|---:|---:|
+| Alcance | — | — |
+| Vistas | — | — |
+| Me gusta | 1 | 1 |
+| Compartidos | — | — |
+
+## Historias
+
+Instagram solo da estos datos mientras la historia está activa (24 horas).
+
+| Fecha | Tema | Alcance | Vistas | Respuestas |
+|---|---|---:|---:|---:|
+| 01/12 | La Voyager 1 acaba de hacer historia: está a un día luz de la Tierra. | — | — | — |
+
