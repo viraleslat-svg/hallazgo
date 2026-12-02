@@ -1,15 +1,16 @@
 # Métricas de @hallazgo.lat
 
-Actualizado el 01/12 a las 15:45 (hora de Argentina). Se actualiza solo todos los días a la mañana.
+Actualizado el 02/12 a las 10:38 (hora de Argentina). Se actualiza solo todos los días a la mañana.
 
 > ⚠️ Por ahora solo se ven seguidores, "me gusta" y comentarios. Para ver alcance, vistas, guardados y compartidos, el token necesita el permiso **instagram_manage_insights**.
 
 ## Seguidores
 
-**1** seguidor · — desde ayer · — en 7 días · sigue a 7 · 8 publicaciones
+**1** seguidor · 0 desde ayer · — en 7 días · sigue a 7 · 9 publicaciones
 
 | Día | Seguidores | Alcance del día anterior | Visitas al perfil |
 |---|---:|---:|---:|
+| 02/12 | 1 | — | — |
 | 01/12 | 1 | — | — |
 
 ## Publicaciones
@@ -18,6 +19,7 @@ Las últimas 21, de la más nueva a la más vieja. Los números son el total des
 
 | Fecha | Tipo | Tema | Alcance | Vistas | Me gusta | Coment. | Guardados | Compartidos | Seguidores nuevos |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 02/12 | Carrusel | [Apple está creando su propio agente de inteligencia artificial, y l…](https://www.instagram.com/p/DgbmG7_DsDv/) | — | — | 0 | 0 | — | — | — |
 | 01/12 | Reel | [Apple prepara su propio agente de IA… y lo delató una oferta de tra…](https://www.instagram.com/reel/DgaegMVPCsY/) | — | — | 0 | 0 | — | — | — |
 | 01/12 | Carrusel | [La Voyager 1 acaba de hacer historia: está a un día luz de la Tierra.](https://www.instagram.com/p/DgZAJuDCSxW/) | — | — | 0 | 0 | — | — | — |
 | 29/11 | Carrusel | [3 hallazgos de la semana, por si te los perdiste](https://www.instagram.com/p/DgWVVlRjDOw/) | — | — | 0 | 0 | — | — | — |

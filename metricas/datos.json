@@ -5,6 +5,12 @@
       "seguidores": 1,
       "seguidos": 7,
       "publicaciones": 8
+    },
+    {
+      "fecha": "2026-12-02",
+      "seguidores": 1,
+      "seguidos": 7,
+      "publicaciones": 9
     }
   ],
   "publicaciones": {
@@ -95,6 +101,17 @@
       "me_gusta": 2,
       "comentarios": 0,
       "metricas": {}
+    },
+    "17945916516395210": {
+      "fecha": "2026-12-02",
+      "publicado": "2026-12-02T03:31:52.000Z",
+      "tipo": "Carrusel",
+      "tema": "Apple está creando su propio agente de inteligencia artificial, y l…",
+      "carpeta": null,
+      "permalink": "https://www.instagram.com/p/DgbmG7_DsDv/",
+      "me_gusta": 0,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -105,5 +122,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-01T15:45"
+  "actualizado": "2026-12-02T10:38"
 }
