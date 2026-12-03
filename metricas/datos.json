@@ -11,6 +11,12 @@
       "seguidores": 1,
       "seguidos": 7,
       "publicaciones": 9
+    },
+    {
+      "fecha": "2026-12-03",
+      "seguidores": 1,
+      "seguidos": 7,
+      "publicaciones": 10
     }
   ],
   "publicaciones": {
@@ -107,8 +113,19 @@
       "publicado": "2026-12-02T03:31:52.000Z",
       "tipo": "Carrusel",
       "tema": "Apple está creando su propio agente de inteligencia artificial, y l…",
-      "carpeta": null,
+      "carpeta": "2026-12-01-ia-apple-agente",
       "permalink": "https://www.instagram.com/p/DgbmG7_DsDv/",
+      "me_gusta": 0,
+      "comentarios": 0,
+      "metricas": {}
+    },
+    "18122258546606603": {
+      "fecha": "2026-12-02",
+      "publicado": "2026-12-02T17:18:54.000Z",
+      "tipo": "Reel",
+      "tema": "La humanidad desvió un asteroide… y ahora una nave llegó a ver qué…",
+      "carpeta": "2026-12-02-espacio-hera-asteroide",
+      "permalink": "https://www.instagram.com/reel/DgdEtIHSGKX/",
       "me_gusta": 0,
       "comentarios": 0,
       "metricas": {}
@@ -122,5 +139,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-02T10:38"
+  "actualizado": "2026-12-03T10:42"
 }
