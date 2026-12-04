@@ -17,6 +17,12 @@
       "seguidores": 1,
       "seguidos": 7,
       "publicaciones": 10
+    },
+    {
+      "fecha": "2026-12-04",
+      "seguidores": 1,
+      "seguidos": 7,
+      "publicaciones": 12
     }
   ],
   "publicaciones": {
@@ -129,6 +135,28 @@
       "me_gusta": 0,
       "comentarios": 0,
       "metricas": {}
+    },
+    "18156782905528385": {
+      "fecha": "2026-12-04",
+      "publicado": "2026-12-04T03:07:48.000Z",
+      "tipo": "Carrusel",
+      "tema": "En 2022, la NASA estrelló una nave contra un asteroide para desviar…",
+      "carpeta": null,
+      "permalink": "https://www.instagram.com/p/Dggs8Oqj4t-/",
+      "me_gusta": 0,
+      "comentarios": 0,
+      "metricas": {}
+    },
+    "18105430283423043": {
+      "fecha": "2026-12-03",
+      "publicado": "2026-12-03T17:22:44.000Z",
+      "tipo": "Reel",
+      "tema": "Los grandes bancos de Estados Unidos están frenando a los agentes d…",
+      "carpeta": "2026-12-03-ia-bancos-bloquean-agentes",
+      "permalink": "https://www.instagram.com/reel/Dgfp7Z1g4eo/",
+      "me_gusta": 0,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -139,5 +167,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-03T10:42"
+  "actualizado": "2026-12-04T09:51"
 }
