@@ -23,6 +23,12 @@
       "seguidores": 1,
       "seguidos": 7,
       "publicaciones": 12
+    },
+    {
+      "fecha": "2026-12-05",
+      "seguidores": 2,
+      "seguidos": 8,
+      "publicaciones": 13
     }
   ],
   "publicaciones": {
@@ -141,9 +147,9 @@
       "publicado": "2026-12-04T03:07:48.000Z",
       "tipo": "Carrusel",
       "tema": "En 2022, la NASA estrelló una nave contra un asteroide para desviar…",
-      "carpeta": null,
+      "carpeta": "2026-12-02-espacio-hera-asteroide",
       "permalink": "https://www.instagram.com/p/Dggs8Oqj4t-/",
-      "me_gusta": 0,
+      "me_gusta": 1,
       "comentarios": 0,
       "metricas": {}
     },
@@ -157,6 +163,17 @@
       "me_gusta": 0,
       "comentarios": 0,
       "metricas": {}
+    },
+    "17979829317152170": {
+      "fecha": "2026-12-04",
+      "publicado": "2026-12-04T16:22:07.000Z",
+      "tipo": "Reel",
+      "tema": "Hace 34 millones de años vivía un roedor de unos 30 kilos.",
+      "carpeta": "2026-12-04-ciencia-roedor-gigante",
+      "permalink": "https://www.instagram.com/reel/DgiHyujz6a5/",
+      "me_gusta": 1,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -167,5 +184,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-04T09:51"
+  "actualizado": "2026-12-05T09:40"
 }
