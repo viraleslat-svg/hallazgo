@@ -29,6 +29,12 @@
       "seguidores": 2,
       "seguidos": 8,
       "publicaciones": 13
+    },
+    {
+      "fecha": "2026-12-06",
+      "seguidores": 2,
+      "seguidos": 8,
+      "publicaciones": 14
     }
   ],
   "publicaciones": {
@@ -174,6 +180,17 @@
       "me_gusta": 1,
       "comentarios": 0,
       "metricas": {}
+    },
+    "18151866391569961": {
+      "fecha": "2026-12-05",
+      "publicado": "2026-12-05T16:02:48.000Z",
+      "tipo": "Reel",
+      "tema": "La IA de OpenAI ya resuelve sola casi la mitad de sus tareas de inv…",
+      "carpeta": "2026-12-05-ia-agentes-openai",
+      "permalink": "https://www.instagram.com/reel/DgkqYHjJfsQ/",
+      "me_gusta": 0,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -184,5 +201,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-05T09:40"
+  "actualizado": "2026-12-06T09:38"
 }
