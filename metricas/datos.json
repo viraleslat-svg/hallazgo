@@ -35,6 +35,12 @@
       "seguidores": 2,
       "seguidos": 8,
       "publicaciones": 14
+    },
+    {
+      "fecha": "2026-12-07",
+      "seguidores": 4,
+      "seguidos": 9,
+      "publicaciones": 15
     }
   ],
   "publicaciones": {
@@ -76,7 +82,7 @@
       "publicado": "2026-11-29T16:02:23.000Z",
       "tipo": "Reel",
       "tema": "Los 3 hallazgos de la semana, en un ratito",
-      "carpeta": "2026-11-29-resumen-3-hallazgos-semana",
+      "carpeta": "2026-12-06-resumen-3-hallazgos-semana",
       "permalink": "https://www.instagram.com/reel/DgVNkPFgxCL/",
       "me_gusta": 2,
       "comentarios": 0,
@@ -191,6 +197,17 @@
       "me_gusta": 0,
       "comentarios": 0,
       "metricas": {}
+    },
+    "18133837850509151": {
+      "fecha": "2026-12-06",
+      "publicado": "2026-12-07T02:28:08.000Z",
+      "tipo": "Carrusel",
+      "tema": "Hace 34 millones de años, en lo que hoy es Tailandia, vivía un roed…",
+      "carpeta": null,
+      "permalink": "https://www.instagram.com/p/DgoWx0tDYbr/",
+      "me_gusta": 1,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -201,5 +218,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-06T09:38"
+  "actualizado": "2026-12-07T09:43"
 }
