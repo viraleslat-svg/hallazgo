@@ -41,6 +41,12 @@
       "seguidores": 4,
       "seguidos": 9,
       "publicaciones": 15
+    },
+    {
+      "fecha": "2026-12-08",
+      "seguidores": 4,
+      "seguidos": 9,
+      "publicaciones": 16
     }
   ],
   "publicaciones": {
@@ -203,8 +209,19 @@
       "publicado": "2026-12-07T02:28:08.000Z",
       "tipo": "Carrusel",
       "tema": "Hace 34 millones de años, en lo que hoy es Tailandia, vivía un roed…",
-      "carpeta": null,
+      "carpeta": "2026-12-04-ciencia-roedor-gigante",
       "permalink": "https://www.instagram.com/p/DgoWx0tDYbr/",
+      "me_gusta": 1,
+      "comentarios": 0,
+      "metricas": {}
+    },
+    "18078204059764790": {
+      "fecha": "2026-12-07",
+      "publicado": "2026-12-07T16:27:22.000Z",
+      "tipo": "Reel",
+      "tema": "Cavaban para construir un tren en Ciudad de México y encontraron 9…",
+      "carpeta": "2026-12-07-ciencia-osario-tren-cdmx",
+      "permalink": "https://www.instagram.com/reel/Dgp2xyTsKm9/",
       "me_gusta": 1,
       "comentarios": 0,
       "metricas": {}
@@ -218,5 +235,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-07T09:43"
+  "actualizado": "2026-12-08T09:50"
 }
