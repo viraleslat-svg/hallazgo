@@ -47,6 +47,12 @@
       "seguidores": 4,
       "seguidos": 9,
       "publicaciones": 16
+    },
+    {
+      "fecha": "2026-12-09",
+      "seguidores": 4,
+      "seguidos": 9,
+      "publicaciones": 22
     }
   ],
   "publicaciones": {
@@ -225,6 +231,28 @@
       "me_gusta": 1,
       "comentarios": 0,
       "metricas": {}
+    },
+    "18393974887230148": {
+      "fecha": "2026-12-08",
+      "publicado": "2026-12-09T02:28:32.000Z",
+      "tipo": "Carrusel",
+      "tema": "En marzo, los agentes de IA de OpenAI resolvían solos el 23 % de su…",
+      "carpeta": null,
+      "permalink": "https://www.instagram.com/p/Dgtga6cDnm4/",
+      "me_gusta": 0,
+      "comentarios": 0,
+      "metricas": {}
+    },
+    "17917178772486797": {
+      "fecha": "2026-12-08",
+      "publicado": "2026-12-08T16:27:37.000Z",
+      "tipo": "Reel",
+      "tema": "Tu reloj inteligente podría avisarte si tienes presión alta.",
+      "carpeta": "2026-12-08-ia-reloj-presion-alta",
+      "permalink": "https://www.instagram.com/reel/DgsbmzNJ_em/",
+      "me_gusta": 1,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -235,5 +263,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-08T09:50"
+  "actualizado": "2026-12-09T10:08"
 }
