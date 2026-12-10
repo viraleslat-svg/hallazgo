@@ -53,6 +53,12 @@
       "seguidores": 4,
       "seguidos": 9,
       "publicaciones": 22
+    },
+    {
+      "fecha": "2026-12-10",
+      "seguidores": 4,
+      "seguidos": 9,
+      "publicaciones": 23
     }
   ],
   "publicaciones": {
@@ -237,7 +243,7 @@
       "publicado": "2026-12-09T02:28:32.000Z",
       "tipo": "Carrusel",
       "tema": "En marzo, los agentes de IA de OpenAI resolvían solos el 23 % de su…",
-      "carpeta": null,
+      "carpeta": "2026-12-05-ia-agentes-openai",
       "permalink": "https://www.instagram.com/p/Dgtga6cDnm4/",
       "me_gusta": 0,
       "comentarios": 0,
@@ -253,6 +259,17 @@
       "me_gusta": 1,
       "comentarios": 0,
       "metricas": {}
+    },
+    "18135015505829594": {
+      "fecha": "2026-12-09",
+      "publicado": "2026-12-09T16:58:39.000Z",
+      "tipo": "Reel",
+      "tema": "Después de 8 años de viaje, la nave BepiColombo llegó a Mercurio, e…",
+      "carpeta": "2026-12-09-espacio-bepicolombo-mercurio",
+      "permalink": "https://www.instagram.com/reel/DgvD8vwO015/",
+      "me_gusta": 1,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -263,5 +280,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-09T10:08"
+  "actualizado": "2026-12-10T10:17"
 }

@@ -1,15 +1,16 @@
 # Métricas de @hallazgo.lat
 
-Actualizado el 09/12 a las 10:08 (hora de Argentina). Se actualiza solo todos los días a la mañana.
+Actualizado el 10/12 a las 10:17 (hora de Argentina). Se actualiza solo todos los días a la mañana.
 
 > ⚠️ Por ahora solo se ven seguidores, "me gusta" y comentarios. Para ver alcance, vistas, guardados y compartidos, el token necesita el permiso **instagram_manage_insights**.
 
 ## Seguidores
 
-**4** seguidores · 0 desde ayer · +3 en 7 días · sigue a 9 · 22 publicaciones
+**4** seguidores · 0 desde ayer · +3 en 7 días · sigue a 9 · 23 publicaciones
 
 | Día | Seguidores | Alcance del día anterior | Visitas al perfil |
 |---|---:|---:|---:|
+| 10/12 | 4 | — | — |
 | 09/12 | 4 | — | — |
 | 08/12 | 4 | — | — |
 | 07/12 | 4 | — | — |
@@ -26,6 +27,7 @@ Las últimas 21, de la más nueva a la más vieja. Los números son el total des
 
 | Fecha | Tipo | Tema | Alcance | Vistas | Me gusta | Coment. | Guardados | Compartidos | Seguidores nuevos |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 09/12 | Reel | [Después de 8 años de viaje, la nave BepiColombo llegó a Mercurio, e…](https://www.instagram.com/reel/DgvD8vwO015/) | — | — | 1 | 0 | — | — | — |
 | 08/12 | Carrusel | [En marzo, los agentes de IA de OpenAI resolvían solos el 23 % de su…](https://www.instagram.com/p/Dgtga6cDnm4/) | — | — | 0 | 0 | — | — | — |
 | 08/12 | Reel | [Tu reloj inteligente podría avisarte si tienes presión alta.](https://www.instagram.com/reel/DgsbmzNJ_em/) | — | — | 1 | 0 | — | — | — |
 | 07/12 | Reel | [Cavaban para construir un tren en Ciudad de México y encontraron 9…](https://www.instagram.com/reel/Dgp2xyTsKm9/) | — | — | 1 | 0 | — | — | — |
