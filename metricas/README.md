@@ -1,15 +1,16 @@
 # Métricas de @hallazgo.lat
 
-Actualizado el 10/12 a las 10:17 (hora de Argentina). Se actualiza solo todos los días a la mañana.
+Actualizado el 11/12 a las 10:02 (hora de Argentina). Se actualiza solo todos los días a la mañana.
 
 > ⚠️ Por ahora solo se ven seguidores, "me gusta" y comentarios. Para ver alcance, vistas, guardados y compartidos, el token necesita el permiso **instagram_manage_insights**.
 
 ## Seguidores
 
-**4** seguidores · 0 desde ayer · +3 en 7 días · sigue a 9 · 23 publicaciones
+**4** seguidores · 0 desde ayer · +3 en 7 días · sigue a 9 · 25 publicaciones
 
 | Día | Seguidores | Alcance del día anterior | Visitas al perfil |
 |---|---:|---:|---:|
+| 11/12 | 4 | — | — |
 | 10/12 | 4 | — | — |
 | 09/12 | 4 | — | — |
 | 08/12 | 4 | — | — |
@@ -27,6 +28,8 @@ Las últimas 21, de la más nueva a la más vieja. Los números son el total des
 
 | Fecha | Tipo | Tema | Alcance | Vistas | Me gusta | Coment. | Guardados | Compartidos | Seguidores nuevos |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 10/12 | Carrusel | [3 hallazgos de la semana, por si te los perdiste](https://www.instagram.com/p/DgyteSDkeF6/) | — | — | 0 | 0 | — | — | — |
+| 10/12 | Reel | [ChatGPT y Gemini estrenaron IA nueva la misma semana.](https://www.instagram.com/reel/DgxobjDx5uC/) | — | — | 0 | 0 | — | — | — |
 | 09/12 | Reel | [Después de 8 años de viaje, la nave BepiColombo llegó a Mercurio, e…](https://www.instagram.com/reel/DgvD8vwO015/) | — | — | 1 | 0 | — | — | — |
 | 08/12 | Carrusel | [En marzo, los agentes de IA de OpenAI resolvían solos el 23 % de su…](https://www.instagram.com/p/Dgtga6cDnm4/) | — | — | 0 | 0 | — | — | — |
 | 08/12 | Reel | [Tu reloj inteligente podría avisarte si tienes presión alta.](https://www.instagram.com/reel/DgsbmzNJ_em/) | — | — | 1 | 0 | — | — | — |
