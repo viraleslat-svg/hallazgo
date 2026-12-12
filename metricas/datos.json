@@ -65,6 +65,12 @@
       "seguidores": 4,
       "seguidos": 9,
       "publicaciones": 25
+    },
+    {
+      "fecha": "2026-12-12",
+      "seguidores": 4,
+      "seguidos": 9,
+      "publicaciones": 26
     }
   ],
   "publicaciones": {
@@ -282,7 +288,7 @@
       "publicado": "2026-12-11T02:58:45.000Z",
       "tipo": "Carrusel",
       "tema": "3 hallazgos de la semana, por si te los perdiste",
-      "carpeta": null,
+      "carpeta": "2026-12-06-resumen-3-hallazgos-semana",
       "permalink": "https://www.instagram.com/p/DgyteSDkeF6/",
       "me_gusta": 0,
       "comentarios": 0,
@@ -298,6 +304,17 @@
       "me_gusta": 0,
       "comentarios": 0,
       "metricas": {}
+    },
+    "18619272205064864": {
+      "fecha": "2026-12-11",
+      "publicado": "2026-12-11T16:51:13.000Z",
+      "tipo": "Reel",
+      "tema": "Una especie nueva de gato salvaje, la primera en más de 100 años",
+      "carpeta": "2026-12-11-ciencia-gato-tilcayo",
+      "permalink": "https://www.instagram.com/reel/Dg0MsGqg1F5/",
+      "me_gusta": 0,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -308,5 +325,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-11T10:02"
+  "actualizado": "2026-12-12T09:41"
 }
