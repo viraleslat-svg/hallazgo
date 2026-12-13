@@ -71,6 +71,12 @@
       "seguidores": 4,
       "seguidos": 9,
       "publicaciones": 26
+    },
+    {
+      "fecha": "2026-12-13",
+      "seguidores": 4,
+      "seguidos": 9,
+      "publicaciones": 28
     }
   ],
   "publicaciones": {
@@ -315,6 +321,28 @@
       "me_gusta": 0,
       "comentarios": 0,
       "metricas": {}
+    },
+    "17892486471625184": {
+      "fecha": "2026-12-12",
+      "publicado": "2026-12-13T02:59:25.000Z",
+      "tipo": "Carrusel",
+      "tema": "Bajo las obras de un tren en Ciudad de México aparecieron 9 osament…",
+      "carpeta": null,
+      "permalink": "https://www.instagram.com/p/Dg33IRHDEFo/",
+      "me_gusta": 0,
+      "comentarios": 0,
+      "metricas": {}
+    },
+    "17924628183241998": {
+      "fecha": "2026-12-12",
+      "publicado": "2026-12-12T16:26:51.000Z",
+      "tipo": "Reel",
+      "tema": "Encontraron una estrella que gira más de 260 veces por segundo.",
+      "carpeta": "2026-12-12-espacio-pulsar-260-vueltas",
+      "permalink": "https://www.instagram.com/reel/Dg2usnStk-c/",
+      "me_gusta": 2,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -325,5 +353,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-12T09:41"
+  "actualizado": "2026-12-13T09:45"
 }
