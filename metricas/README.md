@@ -1,15 +1,16 @@
 # Métricas de @hallazgo.lat
 
-Actualizado el 13/12 a las 09:45 (hora de Argentina). Se actualiza solo todos los días a la mañana.
+Actualizado el 14/12 a las 10:25 (hora de Argentina). Se actualiza solo todos los días a la mañana.
 
 > ⚠️ Por ahora solo se ven seguidores, "me gusta" y comentarios. Para ver alcance, vistas, guardados y compartidos, el token necesita el permiso **instagram_manage_insights**.
 
 ## Seguidores
 
-**4** seguidores · 0 desde ayer · +2 en 7 días · sigue a 9 · 28 publicaciones
+**4** seguidores · 0 desde ayer · 0 en 7 días · sigue a 9 · 29 publicaciones
 
 | Día | Seguidores | Alcance del día anterior | Visitas al perfil |
 |---|---:|---:|---:|
+| 14/12 | 4 | — | — |
 | 13/12 | 4 | — | — |
 | 12/12 | 4 | — | — |
 | 11/12 | 4 | — | — |
@@ -30,6 +31,7 @@ Las últimas 21, de la más nueva a la más vieja. Los números son el total des
 
 | Fecha | Tipo | Tema | Alcance | Vistas | Me gusta | Coment. | Guardados | Compartidos | Seguidores nuevos |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 13/12 | Reel | [Los 3 hallazgos de la semana, en un ratito](https://www.instagram.com/reel/Dg5TOo3htAp/) | — | — | 0 | 0 | — | — | — |
 | 12/12 | Carrusel | [Bajo las obras de un tren en Ciudad de México aparecieron 9 osament…](https://www.instagram.com/p/Dg33IRHDEFo/) | — | — | 0 | 0 | — | — | — |
 | 12/12 | Reel | [Encontraron una estrella que gira más de 260 veces por segundo.](https://www.instagram.com/reel/Dg2usnStk-c/) | — | — | 2 | 0 | — | — | — |
 | 11/12 | Reel | [Una especie nueva de gato salvaje, la primera en más de 100 años](https://www.instagram.com/reel/Dg0MsGqg1F5/) | — | — | 0 | 0 | — | — | — |
@@ -50,7 +52,6 @@ Las últimas 21, de la más nueva a la más vieja. Los números son el total des
 | 01/12 | Carrusel | [La Voyager 1 acaba de hacer historia: está a un día luz de la Tierra.](https://www.instagram.com/p/DgZAJuDCSxW/) | — | — | 0 | 0 | — | — | — |
 | 29/11 | Carrusel | [3 hallazgos de la semana, por si te los perdiste](https://www.instagram.com/p/DgWVVlRjDOw/) | — | — | 0 | 0 | — | — | — |
 | 29/11 | Reel | [Los 3 hallazgos de la semana, en un ratito](https://www.instagram.com/reel/DgVNkPFgxCL/) | — | — | 2 | 0 | — | — | — |
-| 28/11 | Carrusel | [Eran desconocidas para la ciencia: 57 especies nuevas viven en el f…](https://www.instagram.com/p/DgTvnqqDTlW/) | — | — | 1 | 0 | — | — | — |
 
 ## Reels vs. carruseles
 

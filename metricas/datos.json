@@ -77,6 +77,12 @@
       "seguidores": 4,
       "seguidos": 9,
       "publicaciones": 28
+    },
+    {
+      "fecha": "2026-12-14",
+      "seguidores": 4,
+      "seguidos": 9,
+      "publicaciones": 29
     }
   ],
   "publicaciones": {
@@ -327,7 +333,7 @@
       "publicado": "2026-12-13T02:59:25.000Z",
       "tipo": "Carrusel",
       "tema": "Bajo las obras de un tren en Ciudad de México aparecieron 9 osament…",
-      "carpeta": null,
+      "carpeta": "2026-12-07-ciencia-osario-tren-cdmx",
       "permalink": "https://www.instagram.com/p/Dg33IRHDEFo/",
       "me_gusta": 0,
       "comentarios": 0,
@@ -343,6 +349,17 @@
       "me_gusta": 2,
       "comentarios": 0,
       "metricas": {}
+    },
+    "18129607444721346": {
+      "fecha": "2026-12-13",
+      "publicado": "2026-12-13T16:24:33.000Z",
+      "tipo": "Reel",
+      "tema": "Los 3 hallazgos de la semana, en un ratito",
+      "carpeta": "2026-12-13-resumen-3-hallazgos-semana",
+      "permalink": "https://www.instagram.com/reel/Dg5TOo3htAp/",
+      "me_gusta": 0,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -353,5 +370,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-13T09:45"
+  "actualizado": "2026-12-14T10:25"
 }
