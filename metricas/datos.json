@@ -83,6 +83,12 @@
       "seguidores": 4,
       "seguidos": 9,
       "publicaciones": 29
+    },
+    {
+      "fecha": "2026-12-15",
+      "seguidores": 4,
+      "seguidos": 9,
+      "publicaciones": 31
     }
   ],
   "publicaciones": {
@@ -360,6 +366,28 @@
       "me_gusta": 0,
       "comentarios": 0,
       "metricas": {}
+    },
+    "17960233683289580": {
+      "fecha": "2026-12-14",
+      "publicado": "2026-12-15T02:57:51.000Z",
+      "tipo": "Carrusel",
+      "tema": "Una IA de Google detecta la presión alta usando solo los sensores d…",
+      "carpeta": null,
+      "permalink": "https://www.instagram.com/p/Dg9AjN7l04u/",
+      "me_gusta": 0,
+      "comentarios": 0,
+      "metricas": {}
+    },
+    "18476347978187091": {
+      "fecha": "2026-12-14",
+      "publicado": "2026-12-14T16:57:25.000Z",
+      "tipo": "Reel",
+      "tema": "Los pichones de hornero tienen dos parásitos… que terminan frenándo…",
+      "carpeta": "2026-12-14-ciencia-hornero-parasitos",
+      "permalink": "https://www.instagram.com/reel/Dg77xBXB6Ho/",
+      "me_gusta": 0,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -370,5 +398,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-14T10:25"
+  "actualizado": "2026-12-15T10:08"
 }
