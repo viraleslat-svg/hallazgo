@@ -66,7 +66,11 @@ async function pendientes() {
     .map((d) => d.name)
     .sort();
   const out = [];
-  for (const d of dirs) if (!(await existe(path.join(POSTS_DIR, d, 'publicado.json')))) out.push(d);
+  for (const d of dirs) {
+    // Desde el 20/12 hay posts que son solo reel (sin 01.jpg): no son carruseles pendientes.
+    if (await existe(path.join(POSTS_DIR, d, 'publicado.json'))) continue;
+    if (await existe(path.join(POSTS_DIR, d, '01.jpg'))) out.push(d);
+  }
   return out;
 }
 
