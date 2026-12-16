@@ -43,7 +43,6 @@ if (!REPO || !SHA) fail('Este script está pensado para correr en GitHub Actions
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const hoy = () => new Intl.DateTimeFormat('en-CA', { timeZone: ZONA }).format(new Date()); // AAAA-MM-DD
-const primeraLinea = (s) => s.split('\n')[0].trim();
 
 async function api(method, endpoint, params = {}) {
   const query = new URLSearchParams({ ...params, access_token: TOKEN });
@@ -164,7 +163,7 @@ async function modoReel() {
   console.log(`Publicando el reel de ${reel.dir}`);
   const registro = (id, permalink, timestamp) => writeFile(path.join(reel.full, 'reel-publicado.json'),
     `${JSON.stringify({ id, permalink, timestamp: timestamp || new Date().toISOString() }, null, 2)}\n`);
-  const previo = await yaPublicado(igId, reel);
+  const previo = await yaPublicado(igId, reel, 'reel');
   if (previo) {
     console.log(`Ya estaba publicado (${previo.permalink}); solo lo marco como hecho.`);
     await registro(previo.id, previo.permalink, previo.timestamp);
@@ -210,9 +209,15 @@ async function crearItems(igId, post) {
   return ids;
 }
 
-async function yaPublicado(igId, post) {
-  const { data = [] } = await api('GET', `${igId}/media`, { fields: 'id,caption,permalink,timestamp', limit: '10' });
-  return data.find((m) => m.caption && primeraLinea(m.caption) === primeraLinea(post.caption));
+// Por si una ejecución anterior publicó y falló después. Compara el texto completo y el tipo:
+// un reel y el carrusel del mismo tema (o dos resúmenes del domingo) pueden empezar con la misma línea.
+async function yaPublicado(igId, item, tipo) {
+  const { data = [] } = await api('GET', `${igId}/media`, {
+    fields: 'id,caption,media_type,media_product_type,permalink,timestamp', limit: '25',
+  });
+  const normal = (s) => s.replace(/\s+/g, ' ').trim();
+  const esDelTipo = (m) => (tipo === 'reel' ? m.media_product_type === 'REELS' : m.media_type === 'CAROUSEL_ALBUM');
+  return data.find((m) => m.caption && esDelTipo(m) && normal(m.caption) === normal(item.caption));
 }
 
 async function marcar(post, id, permalink, timestamp) {
@@ -312,7 +317,7 @@ async function main() {
 
   const post = await cargarPost(toca[0]);
   console.log(`Publicando ${post.dir} (${post.files.length} imágenes)`);
-  const previo = await yaPublicado(igId, post);
+  const previo = await yaPublicado(igId, post, 'post');
   if (previo) {
     console.log(`Ya estaba publicado (${previo.permalink}); solo lo marco como hecho.`);
     await marcar(post, previo.id, previo.permalink, previo.timestamp);

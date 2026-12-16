@@ -239,8 +239,8 @@ async function main() {
   if (fallos.length) {
     const permiso = fallos.find(esDePermiso);
     if (!conEstadisticas && permiso) {
-      anotar('error', `Se guardaron seguidores, "me gusta" y comentarios, pero no las estadísticas: al token le falta el permiso instagram_manage_insights. Detalle: ${permiso.message}`);
-      process.exitCode = 1;
+      // Aviso y no error: si no, GitHub manda un email de "falló" todos los días hasta que se agregue el permiso.
+      anotar('warning', `Se guardaron seguidores, "me gusta" y comentarios, pero no las estadísticas: al token le falta el permiso instagram_manage_insights. Detalle: ${permiso.message}`);
     } else {
       const unicos = [...new Set(fallos.map((e) => e.message.replace(/^\d+\//, '')))].slice(0, 5);
       anotar('warning', `Algunas métricas no se pudieron leer (${fallos.length}):\n${unicos.join('\n')}`);
