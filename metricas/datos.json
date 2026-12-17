@@ -95,6 +95,12 @@
       "seguidores": 4,
       "seguidos": 9,
       "publicaciones": 32
+    },
+    {
+      "fecha": "2026-12-17",
+      "seguidores": 4,
+      "seguidos": 9,
+      "publicaciones": 33
     }
   ],
   "publicaciones": {
@@ -405,6 +411,17 @@
       "me_gusta": 0,
       "comentarios": 0,
       "metricas": {}
+    },
+    "18015308526003808": {
+      "fecha": "2026-12-16",
+      "publicado": "2026-12-16T15:56:07.000Z",
+      "tipo": "Reel",
+      "tema": "Un telescopio que estudia la materia oscura encontró un cometa nuev…",
+      "carpeta": "2026-12-16-espacio-euclid-cometa",
+      "permalink": "https://www.instagram.com/reel/DhA-WgUBA8A/",
+      "me_gusta": 4,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -415,5 +432,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-16T09:27"
+  "actualizado": "2026-12-17T09:20"
 }
