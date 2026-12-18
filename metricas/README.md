@@ -1,15 +1,16 @@
 # Métricas de @hallazgo.lat
 
-Actualizado el 17/12 a las 09:20 (hora de Argentina). Se actualiza solo todos los días a la mañana.
+Actualizado el 18/12 a las 09:21 (hora de Argentina). Se actualiza solo todos los días a la mañana.
 
 > ⚠️ Por ahora solo se ven seguidores, "me gusta" y comentarios. Para ver alcance, vistas, guardados y compartidos, el token necesita el permiso **instagram_manage_insights**.
 
 ## Seguidores
 
-**4** seguidores · 0 desde ayer · 0 en 7 días · sigue a 9 · 33 publicaciones
+**4** seguidores · 0 desde ayer · 0 en 7 días · sigue a 9 · 34 publicaciones
 
 | Día | Seguidores | Alcance del día anterior | Visitas al perfil |
 |---|---:|---:|---:|
+| 18/12 | 4 | — | — |
 | 17/12 | 4 | — | — |
 | 16/12 | 4 | — | — |
 | 15/12 | 4 | — | — |
@@ -23,7 +24,6 @@ Actualizado el 17/12 a las 09:20 (hora de Argentina). Se actualiza solo todos lo
 | 07/12 | 4 | — | — |
 | 06/12 | 2 | — | — |
 | 05/12 | 2 | — | — |
-| 04/12 | 1 | — | — |
 
 ## Publicaciones
 
@@ -31,6 +31,7 @@ Las últimas 21, de la más nueva a la más vieja. Los números son el total des
 
 | Fecha | Tipo | Tema | Alcance | Vistas | Me gusta | Coment. | Guardados | Compartidos | Seguidores nuevos |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 17/12 | Reel | [Pedirle respuestas a la IA durante unos 10 minutos puede hacerte re…](https://www.instagram.com/reel/DhDjM1PBjVC/) | — | — | 0 | 0 | — | — | — |
 | 16/12 | Reel | [Un telescopio que estudia la materia oscura encontró un cometa nuev…](https://www.instagram.com/reel/DhA-WgUBA8A/) | — | — | 4 | 0 | — | — | — |
 | 15/12 | Reel | [¿Una IA ayudó a resolver el problema más famoso de la matemática?](https://www.instagram.com/reel/Dg-gYg3OAF-/) | — | — | 0 | 0 | — | — | — |
 | 14/12 | Carrusel | [Una IA de Google detecta la presión alta usando solo los sensores d…](https://www.instagram.com/p/Dg9AjN7l04u/) | — | — | 0 | 0 | — | — | — |
@@ -51,7 +52,6 @@ Las últimas 21, de la más nueva a la más vieja. Los números son el total des
 | 04/12 | Carrusel | [En 2022, la NASA estrelló una nave contra un asteroide para desviar…](https://www.instagram.com/p/Dggs8Oqj4t-/) | — | — | 1 | 0 | — | — | — |
 | 03/12 | Reel | [Los grandes bancos de Estados Unidos están frenando a los agentes d…](https://www.instagram.com/reel/Dgfp7Z1g4eo/) | — | — | 0 | 0 | — | — | — |
 | 02/12 | Reel | [La humanidad desvió un asteroide… y ahora una nave llegó a ver qué…](https://www.instagram.com/reel/DgdEtIHSGKX/) | — | — | 0 | 0 | — | — | — |
-| 02/12 | Carrusel | [Apple está creando su propio agente de inteligencia artificial, y l…](https://www.instagram.com/p/DgbmG7_DsDv/) | — | — | 0 | 0 | — | — | — |
 
 ## Reels vs. carruseles
 

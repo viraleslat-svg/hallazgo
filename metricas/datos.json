@@ -101,6 +101,12 @@
       "seguidores": 4,
       "seguidos": 9,
       "publicaciones": 33
+    },
+    {
+      "fecha": "2026-12-18",
+      "seguidores": 4,
+      "seguidos": 9,
+      "publicaciones": 34
     }
   ],
   "publicaciones": {
@@ -422,6 +428,17 @@
       "me_gusta": 4,
       "comentarios": 0,
       "metricas": {}
+    },
+    "18022751270744911": {
+      "fecha": "2026-12-17",
+      "publicado": "2026-12-17T15:56:31.000Z",
+      "tipo": "Reel",
+      "tema": "Pedirle respuestas a la IA durante unos 10 minutos puede hacerte re…",
+      "carpeta": "2026-12-17-ia-pistas-no-respuestas",
+      "permalink": "https://www.instagram.com/reel/DhDjM1PBjVC/",
+      "me_gusta": 0,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -432,5 +449,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-17T09:20"
+  "actualizado": "2026-12-18T09:21"
 }
