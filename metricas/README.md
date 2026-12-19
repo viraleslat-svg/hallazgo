@@ -1,15 +1,16 @@
 # Métricas de @hallazgo.lat
 
-Actualizado el 18/12 a las 09:21 (hora de Argentina). Se actualiza solo todos los días a la mañana.
+Actualizado el 19/12 a las 09:15 (hora de Argentina). Se actualiza solo todos los días a la mañana.
 
 > ⚠️ Por ahora solo se ven seguidores, "me gusta" y comentarios. Para ver alcance, vistas, guardados y compartidos, el token necesita el permiso **instagram_manage_insights**.
 
 ## Seguidores
 
-**4** seguidores · 0 desde ayer · 0 en 7 días · sigue a 9 · 34 publicaciones
+**4** seguidores · 0 desde ayer · 0 en 7 días · sigue a 10 · 35 publicaciones
 
 | Día | Seguidores | Alcance del día anterior | Visitas al perfil |
 |---|---:|---:|---:|
+| 19/12 | 4 | — | — |
 | 18/12 | 4 | — | — |
 | 17/12 | 4 | — | — |
 | 16/12 | 4 | — | — |
@@ -23,7 +24,6 @@ Actualizado el 18/12 a las 09:21 (hora de Argentina). Se actualiza solo todos lo
 | 08/12 | 4 | — | — |
 | 07/12 | 4 | — | — |
 | 06/12 | 2 | — | — |
-| 05/12 | 2 | — | — |
 
 ## Publicaciones
 
@@ -31,6 +31,7 @@ Las últimas 21, de la más nueva a la más vieja. Los números son el total des
 
 | Fecha | Tipo | Tema | Alcance | Vistas | Me gusta | Coment. | Guardados | Compartidos | Seguidores nuevos |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 18/12 | Reel | [Descubren en la Patagonia un dinosaurio carnívoro de 7 metros.](https://www.instagram.com/reel/DhGHnzwB8ir/) | — | — | 0 | 0 | — | — | — |
 | 17/12 | Reel | [Pedirle respuestas a la IA durante unos 10 minutos puede hacerte re…](https://www.instagram.com/reel/DhDjM1PBjVC/) | — | — | 0 | 0 | — | — | — |
 | 16/12 | Reel | [Un telescopio que estudia la materia oscura encontró un cometa nuev…](https://www.instagram.com/reel/DhA-WgUBA8A/) | — | — | 4 | 0 | — | — | — |
 | 15/12 | Reel | [¿Una IA ayudó a resolver el problema más famoso de la matemática?](https://www.instagram.com/reel/Dg-gYg3OAF-/) | — | — | 0 | 0 | — | — | — |
@@ -43,7 +44,7 @@ Las últimas 21, de la más nueva a la más vieja. Los números son el total des
 | 10/12 | Carrusel | [3 hallazgos de la semana, por si te los perdiste](https://www.instagram.com/p/DgyteSDkeF6/) | — | — | 0 | 0 | — | — | — |
 | 10/12 | Reel | [ChatGPT y Gemini estrenaron IA nueva la misma semana.](https://www.instagram.com/reel/DgxobjDx5uC/) | — | — | 0 | 0 | — | — | — |
 | 09/12 | Reel | [Después de 8 años de viaje, la nave BepiColombo llegó a Mercurio, e…](https://www.instagram.com/reel/DgvD8vwO015/) | — | — | 1 | 0 | — | — | — |
-| 08/12 | Carrusel | [En marzo, los agentes de IA de OpenAI resolvían solos el 23 % de su…](https://www.instagram.com/p/Dgtga6cDnm4/) | — | — | 0 | 0 | — | — | — |
+| 08/12 | Carrusel | [En marzo, los agentes de IA de OpenAI resolvían solos el 23 % de su…](https://www.instagram.com/p/Dgtga6cDnm4/) | — | — | 1 | 0 | — | — | — |
 | 08/12 | Reel | [Tu reloj inteligente podría avisarte si tienes presión alta.](https://www.instagram.com/reel/DgsbmzNJ_em/) | — | — | 1 | 0 | — | — | — |
 | 07/12 | Reel | [Cavaban para construir un tren en Ciudad de México y encontraron 9…](https://www.instagram.com/reel/Dgp2xyTsKm9/) | — | — | 1 | 0 | — | — | — |
 | 06/12 | Carrusel | [Hace 34 millones de años, en lo que hoy es Tailandia, vivía un roed…](https://www.instagram.com/p/DgoWx0tDYbr/) | — | — | 1 | 0 | — | — | — |
@@ -51,7 +52,6 @@ Las últimas 21, de la más nueva a la más vieja. Los números son el total des
 | 04/12 | Reel | [Hace 34 millones de años vivía un roedor de unos 30 kilos.](https://www.instagram.com/reel/DgiHyujz6a5/) | — | — | 1 | 0 | — | — | — |
 | 04/12 | Carrusel | [En 2022, la NASA estrelló una nave contra un asteroide para desviar…](https://www.instagram.com/p/Dggs8Oqj4t-/) | — | — | 1 | 0 | — | — | — |
 | 03/12 | Reel | [Los grandes bancos de Estados Unidos están frenando a los agentes d…](https://www.instagram.com/reel/Dgfp7Z1g4eo/) | — | — | 0 | 0 | — | — | — |
-| 02/12 | Reel | [La humanidad desvió un asteroide… y ahora una nave llegó a ver qué…](https://www.instagram.com/reel/DgdEtIHSGKX/) | — | — | 0 | 0 | — | — | — |
 
 ## Reels vs. carruseles
 

@@ -107,6 +107,12 @@
       "seguidores": 4,
       "seguidos": 9,
       "publicaciones": 34
+    },
+    {
+      "fecha": "2026-12-19",
+      "seguidores": 4,
+      "seguidos": 10,
+      "publicaciones": 35
     }
   ],
   "publicaciones": {
@@ -293,7 +299,7 @@
       "tema": "En marzo, los agentes de IA de OpenAI resolvían solos el 23 % de su…",
       "carpeta": "2026-12-05-ia-agentes-openai",
       "permalink": "https://www.instagram.com/p/Dgtga6cDnm4/",
-      "me_gusta": 0,
+      "me_gusta": 1,
       "comentarios": 0,
       "metricas": {}
     },
@@ -439,6 +445,17 @@
       "me_gusta": 0,
       "comentarios": 0,
       "metricas": {}
+    },
+    "18042363353906862": {
+      "fecha": "2026-12-18",
+      "publicado": "2026-12-18T15:53:16.000Z",
+      "tipo": "Reel",
+      "tema": "Descubren en la Patagonia un dinosaurio carnívoro de 7 metros.",
+      "carpeta": "2026-12-18-ciencia-rinconraptor-neuquen",
+      "permalink": "https://www.instagram.com/reel/DhGHnzwB8ir/",
+      "me_gusta": 0,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -449,5 +466,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-18T09:21"
+  "actualizado": "2026-12-19T09:15"
 }
