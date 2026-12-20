@@ -113,6 +113,12 @@
       "seguidores": 4,
       "seguidos": 10,
       "publicaciones": 35
+    },
+    {
+      "fecha": "2026-12-20",
+      "seguidores": 4,
+      "seguidos": 10,
+      "publicaciones": 36
     }
   ],
   "publicaciones": {
@@ -456,6 +462,17 @@
       "me_gusta": 0,
       "comentarios": 0,
       "metricas": {}
+    },
+    "18149771944508588": {
+      "fecha": "2026-12-19",
+      "publicado": "2026-12-19T15:48:07.000Z",
+      "tipo": "Reel",
+      "tema": "Por primera vez, un robot construyó algo en el espacio sin astronau…",
+      "carpeta": "2026-12-19-espacio-robot-construye-orbita",
+      "permalink": "https://www.instagram.com/reel/DhIr0oahgM3/",
+      "me_gusta": 0,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -466,5 +483,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-19T09:15"
+  "actualizado": "2026-12-20T09:14"
 }
