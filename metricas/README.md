@@ -1,15 +1,16 @@
 # Métricas de @hallazgo.lat
 
-Actualizado el 20/12 a las 09:14 (hora de Argentina). Se actualiza solo todos los días a la mañana.
+Actualizado el 21/12 a las 09:30 (hora de Argentina). Se actualiza solo todos los días a la mañana.
 
 > ⚠️ Por ahora solo se ven seguidores, "me gusta" y comentarios. Para ver alcance, vistas, guardados y compartidos, el token necesita el permiso **instagram_manage_insights**.
 
 ## Seguidores
 
-**4** seguidores · 0 desde ayer · 0 en 7 días · sigue a 10 · 36 publicaciones
+**4** seguidores · 0 desde ayer · 0 en 7 días · sigue a 10 · 37 publicaciones
 
 | Día | Seguidores | Alcance del día anterior | Visitas al perfil |
 |---|---:|---:|---:|
+| 21/12 | 4 | — | — |
 | 20/12 | 4 | — | — |
 | 19/12 | 4 | — | — |
 | 18/12 | 4 | — | — |
@@ -23,7 +24,6 @@ Actualizado el 20/12 a las 09:14 (hora de Argentina). Se actualiza solo todos lo
 | 10/12 | 4 | — | — |
 | 09/12 | 4 | — | — |
 | 08/12 | 4 | — | — |
-| 07/12 | 4 | — | — |
 
 ## Publicaciones
 
@@ -31,6 +31,7 @@ Las últimas 21, de la más nueva a la más vieja. Los números son el total des
 
 | Fecha | Tipo | Tema | Alcance | Vistas | Me gusta | Coment. | Guardados | Compartidos | Seguidores nuevos |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 20/12 | Reel | [¿Te perdiste algo esta semana? Aquí van 3 hallazgos](https://www.instagram.com/reel/DhLRSwmBxhR/) | — | — | 1 | 0 | — | — | — |
 | 19/12 | Reel | [Por primera vez, un robot construyó algo en el espacio sin astronau…](https://www.instagram.com/reel/DhIr0oahgM3/) | — | — | 0 | 0 | — | — | — |
 | 18/12 | Reel | [Descubren en la Patagonia un dinosaurio carnívoro de 7 metros.](https://www.instagram.com/reel/DhGHnzwB8ir/) | — | — | 0 | 0 | — | — | — |
 | 17/12 | Reel | [Pedirle respuestas a la IA durante unos 10 minutos puede hacerte re…](https://www.instagram.com/reel/DhDjM1PBjVC/) | — | — | 0 | 0 | — | — | — |
@@ -51,7 +52,6 @@ Las últimas 21, de la más nueva a la más vieja. Los números son el total des
 | 06/12 | Carrusel | [Hace 34 millones de años, en lo que hoy es Tailandia, vivía un roed…](https://www.instagram.com/p/DgoWx0tDYbr/) | — | — | 1 | 0 | — | — | — |
 | 05/12 | Reel | [La IA de OpenAI ya resuelve sola casi la mitad de sus tareas de inv…](https://www.instagram.com/reel/DgkqYHjJfsQ/) | — | — | 0 | 0 | — | — | — |
 | 04/12 | Reel | [Hace 34 millones de años vivía un roedor de unos 30 kilos.](https://www.instagram.com/reel/DgiHyujz6a5/) | — | — | 1 | 0 | — | — | — |
-| 04/12 | Carrusel | [En 2022, la NASA estrelló una nave contra un asteroide para desviar…](https://www.instagram.com/p/Dggs8Oqj4t-/) | — | — | 1 | 0 | — | — | — |
 
 ## Reels vs. carruseles
 
