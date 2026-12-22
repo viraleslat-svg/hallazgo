@@ -125,6 +125,12 @@
       "seguidores": 4,
       "seguidos": 10,
       "publicaciones": 37
+    },
+    {
+      "fecha": "2026-12-22",
+      "seguidores": 4,
+      "seguidos": 10,
+      "publicaciones": 38
     }
   ],
   "publicaciones": {
@@ -490,6 +496,17 @@
       "me_gusta": 1,
       "comentarios": 0,
       "metricas": {}
+    },
+    "18132510412871406": {
+      "fecha": "2026-12-21",
+      "publicado": "2026-12-21T16:01:42.000Z",
+      "tipo": "Reel",
+      "tema": "Hoy, lunes 21 de diciembre, es el solsticio: el día más largo del a…",
+      "carpeta": "2026-12-21-ciencia-solsticio-dia-mas-largo",
+      "permalink": "https://www.instagram.com/reel/DhN2-jdxYkW/",
+      "me_gusta": 4,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -500,5 +517,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-21T09:30"
+  "actualizado": "2026-12-22T09:26"
 }
