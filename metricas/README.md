@@ -1,15 +1,16 @@
 # Métricas de @hallazgo.lat
 
-Actualizado el 22/12 a las 09:26 (hora de Argentina). Se actualiza solo todos los días a la mañana.
+Actualizado el 23/12 a las 09:26 (hora de Argentina). Se actualiza solo todos los días a la mañana.
 
 > ⚠️ Por ahora solo se ven seguidores, "me gusta" y comentarios. Para ver alcance, vistas, guardados y compartidos, el token necesita el permiso **instagram_manage_insights**.
 
 ## Seguidores
 
-**4** seguidores · 0 desde ayer · 0 en 7 días · sigue a 10 · 38 publicaciones
+**4** seguidores · 0 desde ayer · 0 en 7 días · sigue a 10 · 39 publicaciones
 
 | Día | Seguidores | Alcance del día anterior | Visitas al perfil |
 |---|---:|---:|---:|
+| 23/12 | 4 | — | — |
 | 22/12 | 4 | — | — |
 | 21/12 | 4 | — | — |
 | 20/12 | 4 | — | — |
@@ -23,7 +24,6 @@ Actualizado el 22/12 a las 09:26 (hora de Argentina). Se actualiza solo todos lo
 | 12/12 | 4 | — | — |
 | 11/12 | 4 | — | — |
 | 10/12 | 4 | — | — |
-| 09/12 | 4 | — | — |
 
 ## Publicaciones
 
@@ -31,6 +31,7 @@ Las últimas 21, de la más nueva a la más vieja. Los números son el total des
 
 | Fecha | Tipo | Tema | Alcance | Vistas | Me gusta | Coment. | Guardados | Compartidos | Seguidores nuevos |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 22/12 | Reel | [¿Quién decide qué inteligencia artificial puedes usar en WhatsApp?](https://www.instagram.com/reel/DhQb4lohuBT/) | — | — | 0 | 0 | — | — | — |
 | 21/12 | Reel | [Hoy, lunes 21 de diciembre, es el solsticio: el día más largo del a…](https://www.instagram.com/reel/DhN2-jdxYkW/) | — | — | 4 | 0 | — | — | — |
 | 20/12 | Reel | [¿Te perdiste algo esta semana? Aquí van 3 hallazgos](https://www.instagram.com/reel/DhLRSwmBxhR/) | — | — | 1 | 0 | — | — | — |
 | 19/12 | Reel | [Por primera vez, un robot construyó algo en el espacio sin astronau…](https://www.instagram.com/reel/DhIr0oahgM3/) | — | — | 0 | 0 | — | — | — |
@@ -51,7 +52,6 @@ Las últimas 21, de la más nueva a la más vieja. Los números son el total des
 | 08/12 | Reel | [Tu reloj inteligente podría avisarte si tienes presión alta.](https://www.instagram.com/reel/DgsbmzNJ_em/) | — | — | 1 | 0 | — | — | — |
 | 07/12 | Reel | [Cavaban para construir un tren en Ciudad de México y encontraron 9…](https://www.instagram.com/reel/Dgp2xyTsKm9/) | — | — | 1 | 0 | — | — | — |
 | 06/12 | Carrusel | [Hace 34 millones de años, en lo que hoy es Tailandia, vivía un roed…](https://www.instagram.com/p/DgoWx0tDYbr/) | — | — | 1 | 0 | — | — | — |
-| 05/12 | Reel | [La IA de OpenAI ya resuelve sola casi la mitad de sus tareas de inv…](https://www.instagram.com/reel/DgkqYHjJfsQ/) | — | — | 0 | 0 | — | — | — |
 
 ## Reels vs. carruseles
 
