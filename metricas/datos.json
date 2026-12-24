@@ -137,6 +137,12 @@
       "seguidores": 4,
       "seguidos": 10,
       "publicaciones": 39
+    },
+    {
+      "fecha": "2026-12-24",
+      "seguidores": 4,
+      "seguidos": 10,
+      "publicaciones": 40
     }
   ],
   "publicaciones": {
@@ -524,6 +530,17 @@
       "me_gusta": 0,
       "comentarios": 0,
       "metricas": {}
+    },
+    "17948744019091827": {
+      "fecha": "2026-12-23",
+      "publicado": "2026-12-23T16:03:42.000Z",
+      "tipo": "Reel",
+      "tema": "Esta noche hay superluna, la última del año.",
+      "carpeta": "2026-12-23-espacio-superluna-diciembre",
+      "permalink": "https://www.instagram.com/reel/DhTAyKsqX8W/",
+      "me_gusta": 2,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -534,5 +551,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-23T09:26"
+  "actualizado": "2026-12-24T09:27"
 }
