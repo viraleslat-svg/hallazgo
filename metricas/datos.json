@@ -143,6 +143,12 @@
       "seguidores": 4,
       "seguidos": 10,
       "publicaciones": 40
+    },
+    {
+      "fecha": "2026-12-25",
+      "seguidores": 4,
+      "seguidos": 10,
+      "publicaciones": 41
     }
   ],
   "publicaciones": {
@@ -541,6 +547,17 @@
       "me_gusta": 2,
       "comentarios": 0,
       "metricas": {}
+    },
+    "18183248680380170": {
+      "fecha": "2026-12-24",
+      "publicado": "2026-12-24T16:01:21.000Z",
+      "tipo": "Reel",
+      "tema": "1 de cada 5 jóvenes ya le pidió consejos de salud mental a una inte…",
+      "carpeta": "2026-12-24-ia-jovenes-salud-mental",
+      "permalink": "https://www.instagram.com/reel/DhVlVRGhV6j/",
+      "me_gusta": 0,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -551,5 +568,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-24T09:27"
+  "actualizado": "2026-12-25T14:57"
 }
