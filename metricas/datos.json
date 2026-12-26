@@ -149,6 +149,12 @@
       "seguidores": 4,
       "seguidos": 10,
       "publicaciones": 41
+    },
+    {
+      "fecha": "2026-12-26",
+      "seguidores": 4,
+      "seguidos": 10,
+      "publicaciones": 42
     }
   ],
   "publicaciones": {
@@ -558,6 +564,17 @@
       "me_gusta": 0,
       "comentarios": 0,
       "metricas": {}
+    },
+    "18201941788397501": {
+      "fecha": "2026-12-25",
+      "publicado": "2026-12-25T20:37:06.000Z",
+      "tipo": "Reel",
+      "tema": "Encuentran en Argentina los esqueletos mejor conservados del “abuel…",
+      "carpeta": "2026-12-25-ciencia-abuelo-dinosaurios",
+      "permalink": "https://www.instagram.com/reel/DhYpqx6AZct/",
+      "me_gusta": 2,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -568,5 +585,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-25T14:57"
+  "actualizado": "2026-12-26T13:59"
 }
