@@ -155,6 +155,12 @@
       "seguidores": 4,
       "seguidos": 10,
       "publicaciones": 42
+    },
+    {
+      "fecha": "2026-12-27",
+      "seguidores": 4,
+      "seguidos": 10,
+      "publicaciones": 43
     }
   ],
   "publicaciones": {
@@ -575,6 +581,17 @@
       "me_gusta": 2,
       "comentarios": 0,
       "metricas": {}
+    },
+    "18122789573521404": {
+      "fecha": "2026-12-26",
+      "publicado": "2026-12-26T19:28:33.000Z",
+      "tipo": "Reel",
+      "tema": "Estas son las primeras fotos del telescopio espacial Nancy Grace Ro…",
+      "carpeta": "2026-12-26-espacio-telescopio-roman-fotos",
+      "permalink": "https://www.instagram.com/reel/DhbGofphY4W/",
+      "me_gusta": 1,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -585,5 +602,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-26T13:59"
+  "actualizado": "2026-12-27T14:30"
 }

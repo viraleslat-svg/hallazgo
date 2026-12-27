@@ -1,15 +1,16 @@
 # Métricas de @hallazgo.lat
 
-Actualizado el 26/12 a las 13:59 (hora de Argentina). Se actualiza solo todos los días a la mañana.
+Actualizado el 27/12 a las 14:30 (hora de Argentina). Se actualiza solo todos los días a la mañana.
 
 > ⚠️ Por ahora solo se ven seguidores, "me gusta" y comentarios. Para ver alcance, vistas, guardados y compartidos, el token necesita el permiso **instagram_manage_insights**.
 
 ## Seguidores
 
-**4** seguidores · 0 desde ayer · 0 en 7 días · sigue a 10 · 42 publicaciones
+**4** seguidores · 0 desde ayer · 0 en 7 días · sigue a 10 · 43 publicaciones
 
 | Día | Seguidores | Alcance del día anterior | Visitas al perfil |
 |---|---:|---:|---:|
+| 27/12 | 4 | — | — |
 | 26/12 | 4 | — | — |
 | 25/12 | 4 | — | — |
 | 24/12 | 4 | — | — |
@@ -23,7 +24,6 @@ Actualizado el 26/12 a las 13:59 (hora de Argentina). Se actualiza solo todos lo
 | 16/12 | 4 | — | — |
 | 15/12 | 4 | — | — |
 | 14/12 | 4 | — | — |
-| 13/12 | 4 | — | — |
 
 ## Publicaciones
 
@@ -31,6 +31,7 @@ Las últimas 21, de la más nueva a la más vieja. Los números son el total des
 
 | Fecha | Tipo | Tema | Alcance | Vistas | Me gusta | Coment. | Guardados | Compartidos | Seguidores nuevos |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 26/12 | Reel | [Estas son las primeras fotos del telescopio espacial Nancy Grace Ro…](https://www.instagram.com/reel/DhbGofphY4W/) | — | — | 1 | 0 | — | — | — |
 | 25/12 | Reel | [Encuentran en Argentina los esqueletos mejor conservados del “abuel…](https://www.instagram.com/reel/DhYpqx6AZct/) | — | — | 2 | 0 | — | — | — |
 | 24/12 | Reel | [1 de cada 5 jóvenes ya le pidió consejos de salud mental a una inte…](https://www.instagram.com/reel/DhVlVRGhV6j/) | — | — | 0 | 0 | — | — | — |
 | 23/12 | Reel | [Esta noche hay superluna, la última del año.](https://www.instagram.com/reel/DhTAyKsqX8W/) | — | — | 2 | 0 | — | — | — |
@@ -51,7 +52,6 @@ Las últimas 21, de la más nueva a la más vieja. Los números son el total des
 | 10/12 | Carrusel | [3 hallazgos de la semana, por si te los perdiste](https://www.instagram.com/p/DgyteSDkeF6/) | — | — | 0 | 0 | — | — | — |
 | 10/12 | Reel | [ChatGPT y Gemini estrenaron IA nueva la misma semana.](https://www.instagram.com/reel/DgxobjDx5uC/) | — | — | 0 | 0 | — | — | — |
 | 09/12 | Reel | [Después de 8 años de viaje, la nave BepiColombo llegó a Mercurio, e…](https://www.instagram.com/reel/DgvD8vwO015/) | — | — | 1 | 0 | — | — | — |
-| 08/12 | Carrusel | [En marzo, los agentes de IA de OpenAI resolvían solos el 23 % de su…](https://www.instagram.com/p/Dgtga6cDnm4/) | — | — | 1 | 0 | — | — | — |
 
 ## Reels vs. carruseles
 
