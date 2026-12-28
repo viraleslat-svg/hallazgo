@@ -161,6 +161,12 @@
       "seguidores": 4,
       "seguidos": 10,
       "publicaciones": 43
+    },
+    {
+      "fecha": "2026-12-28",
+      "seguidores": 4,
+      "seguidos": 10,
+      "publicaciones": 44
     }
   ],
   "publicaciones": {
@@ -457,7 +463,7 @@
       "tema": "Los pichones de hornero tienen dos parásitos… que terminan frenándo…",
       "carpeta": "2026-12-14-ciencia-hornero-parasitos",
       "permalink": "https://www.instagram.com/reel/Dg77xBXB6Ho/",
-      "me_gusta": 0,
+      "me_gusta": 1,
       "comentarios": 0,
       "metricas": {}
     },
@@ -592,6 +598,17 @@
       "me_gusta": 1,
       "comentarios": 0,
       "metricas": {}
+    },
+    "18424849702086341": {
+      "fecha": "2026-12-27",
+      "publicado": "2026-12-27T19:52:23.000Z",
+      "tipo": "Reel",
+      "tema": "Lo mejor de la semana, en 3 hallazgos",
+      "carpeta": "2026-12-27-resumen-3-hallazgos-semana",
+      "permalink": "https://www.instagram.com/reel/DhduJECh8V-/",
+      "me_gusta": 1,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -602,5 +619,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-27T14:30"
+  "actualizado": "2026-12-28T18:43"
 }
