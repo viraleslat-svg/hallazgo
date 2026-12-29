@@ -167,6 +167,12 @@
       "seguidores": 4,
       "seguidos": 10,
       "publicaciones": 44
+    },
+    {
+      "fecha": "2026-12-29",
+      "seguidores": 4,
+      "seguidos": 10,
+      "publicaciones": 45
     }
   ],
   "publicaciones": {
@@ -609,6 +615,17 @@
       "me_gusta": 1,
       "comentarios": 0,
       "metricas": {}
+    },
+    "17874602766660574": {
+      "fecha": "2026-12-28",
+      "publicado": "2026-12-29T00:14:08.000Z",
+      "tipo": "Reel",
+      "tema": "Hallan en la Antártida un pingüino que vivió hace más de 35 millone…",
+      "carpeta": "2026-12-28-ciencia-pinguino-fosil-antartida",
+      "permalink": "https://www.instagram.com/reel/Dhgw6VhSBLj/",
+      "me_gusta": 3,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -619,5 +636,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-28T18:43"
+  "actualizado": "2026-12-29T16:13"
 }
