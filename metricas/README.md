@@ -1,15 +1,16 @@
 # Métricas de @hallazgo.lat
 
-Actualizado el 29/12 a las 16:13 (hora de Argentina). Se actualiza solo todos los días a la mañana.
+Actualizado el 30/12 a las 20:13 (hora de Argentina). Se actualiza solo todos los días a la mañana.
 
 > ⚠️ Por ahora solo se ven seguidores, "me gusta" y comentarios. Para ver alcance, vistas, guardados y compartidos, el token necesita el permiso **instagram_manage_insights**.
 
 ## Seguidores
 
-**4** seguidores · 0 desde ayer · 0 en 7 días · sigue a 10 · 45 publicaciones
+**4** seguidores · 0 desde ayer · 0 en 7 días · sigue a 10 · 46 publicaciones
 
 | Día | Seguidores | Alcance del día anterior | Visitas al perfil |
 |---|---:|---:|---:|
+| 30/12 | 4 | — | — |
 | 29/12 | 4 | — | — |
 | 28/12 | 4 | — | — |
 | 27/12 | 4 | — | — |
@@ -23,7 +24,6 @@ Actualizado el 29/12 a las 16:13 (hora de Argentina). Se actualiza solo todos lo
 | 19/12 | 4 | — | — |
 | 18/12 | 4 | — | — |
 | 17/12 | 4 | — | — |
-| 16/12 | 4 | — | — |
 
 ## Publicaciones
 
@@ -31,6 +31,7 @@ Las últimas 21, de la más nueva a la más vieja. Los números son el total des
 
 | Fecha | Tipo | Tema | Alcance | Vistas | Me gusta | Coment. | Guardados | Compartidos | Seguidores nuevos |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 29/12 | Reel | [Google pagará una multa récord por la inteligencia artificial que l…](https://www.instagram.com/reel/DhjFfpohuDA/) | — | — | 1 | 0 | — | — | — |
 | 28/12 | Reel | [Hallan en la Antártida un pingüino que vivió hace más de 35 millone…](https://www.instagram.com/reel/Dhgw6VhSBLj/) | — | — | 3 | 0 | — | — | — |
 | 27/12 | Reel | [Lo mejor de la semana, en 3 hallazgos](https://www.instagram.com/reel/DhduJECh8V-/) | — | — | 1 | 0 | — | — | — |
 | 26/12 | Reel | [Estas son las primeras fotos del telescopio espacial Nancy Grace Ro…](https://www.instagram.com/reel/DhbGofphY4W/) | — | — | 1 | 0 | — | — | — |
@@ -51,7 +52,6 @@ Las últimas 21, de la más nueva a la más vieja. Los números son el total des
 | 12/12 | Carrusel | [Bajo las obras de un tren en Ciudad de México aparecieron 9 osament…](https://www.instagram.com/p/Dg33IRHDEFo/) | — | — | 0 | 0 | — | — | — |
 | 12/12 | Reel | [Encontraron una estrella que gira más de 260 veces por segundo.](https://www.instagram.com/reel/Dg2usnStk-c/) | — | — | 2 | 0 | — | — | — |
 | 11/12 | Reel | [Una especie nueva de gato salvaje, la primera en más de 100 años](https://www.instagram.com/reel/Dg0MsGqg1F5/) | — | — | 0 | 0 | — | — | — |
-| 10/12 | Carrusel | [3 hallazgos de la semana, por si te los perdiste](https://www.instagram.com/p/DgyteSDkeF6/) | — | — | 0 | 0 | — | — | — |
 
 ## Reels vs. carruseles
 

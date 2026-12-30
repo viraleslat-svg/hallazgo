@@ -173,6 +173,12 @@
       "seguidores": 4,
       "seguidos": 10,
       "publicaciones": 45
+    },
+    {
+      "fecha": "2026-12-30",
+      "seguidores": 4,
+      "seguidos": 10,
+      "publicaciones": 46
     }
   ],
   "publicaciones": {
@@ -626,6 +632,17 @@
       "me_gusta": 3,
       "comentarios": 0,
       "metricas": {}
+    },
+    "18495323638116572": {
+      "fecha": "2026-12-29",
+      "publicado": "2026-12-29T21:52:34.000Z",
+      "tipo": "Reel",
+      "tema": "Google pagará una multa récord por la inteligencia artificial que l…",
+      "carpeta": "2026-12-29-ia-google-gemini-ninos-multa",
+      "permalink": "https://www.instagram.com/reel/DhjFfpohuDA/",
+      "me_gusta": 1,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -636,5 +653,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-29T16:13"
+  "actualizado": "2026-12-30T20:13"
 }
