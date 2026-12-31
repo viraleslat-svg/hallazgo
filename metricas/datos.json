@@ -179,6 +179,12 @@
       "seguidores": 4,
       "seguidos": 10,
       "publicaciones": 46
+    },
+    {
+      "fecha": "2026-12-31",
+      "seguidores": 4,
+      "seguidos": 10,
+      "publicaciones": 47
     }
   ],
   "publicaciones": {
@@ -643,6 +649,17 @@
       "me_gusta": 1,
       "comentarios": 0,
       "metricas": {}
+    },
+    "18126721142053180": {
+      "fecha": "2026-12-30",
+      "publicado": "2026-12-30T23:14:15.000Z",
+      "tipo": "Reel",
+      "tema": "🇨🇱 Inauguraron en Chile el telescopio con la cámara digital más g…",
+      "carpeta": null,
+      "permalink": "https://www.instagram.com/reel/DhlzoLghKHF/",
+      "me_gusta": 0,
+      "comentarios": 0,
+      "metricas": {}
     }
   },
   "historias": {
@@ -653,5 +670,5 @@
       "metricas": {}
     }
   },
-  "actualizado": "2026-12-30T20:13"
+  "actualizado": "2026-12-31T16:04"
 }
