@@ -1,6 +1,6 @@
 # Métricas de @hallazgo.lat
 
-Actualizado el 31/12 a las 16:04 (hora de Argentina). Se actualiza solo todos los días a la mañana.
+Actualizado el 01/01 a las 16:04 (hora de Argentina). Se actualiza solo todos los días a la mañana.
 
 > ⚠️ Por ahora solo se ven seguidores, "me gusta" y comentarios. Para ver alcance, vistas, guardados y compartidos, el token necesita el permiso **instagram_manage_insights**.
 
@@ -10,6 +10,7 @@ Actualizado el 31/12 a las 16:04 (hora de Argentina). Se actualiza solo todos lo
 
 | Día | Seguidores | Alcance del día anterior | Visitas al perfil |
 |---|---:|---:|---:|
+| 01/01 | 4 | — | — |
 | 31/12 | 4 | — | — |
 | 30/12 | 4 | — | — |
 | 29/12 | 4 | — | — |
@@ -23,7 +24,6 @@ Actualizado el 31/12 a las 16:04 (hora de Argentina). Se actualiza solo todos lo
 | 21/12 | 4 | — | — |
 | 20/12 | 4 | — | — |
 | 19/12 | 4 | — | — |
-| 18/12 | 4 | — | — |
 
 ## Publicaciones
 
